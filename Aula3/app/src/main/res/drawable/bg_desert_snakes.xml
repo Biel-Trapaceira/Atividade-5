@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+
+    <!-- Céu noturno de basalto -->
+    <path
+        android:fillColor="#120F0D"
+        android:pathData="M 0,0 L 360,0 L 360,640 L 0,640 Z" />
+
+    <!-- Duna distante -->
+    <path
+        android:fillColor="#181310"
+        android:pathData="M 0,490 Q 110,455 230,485 T 360,475 L 360,640 L 0,640 Z" />
+
+    <!-- Cobra do deserto à esquerda -->
+    <path
+        android:fillColor="#291F17"
+        android:pathData="M -10,610 C 35,595 65,575 48,548 C 32,522 8,530 22,500 C 35,472 68,468 85,452 L 77,460 L 88,464 C 70,478 44,482 36,503 C 28,523 58,522 68,548 C 78,576 42,605 -10,625 Z" />
+
+    <!-- Cobra do deserto à direita -->
+    <path
+        android:fillColor="#291F17"
+        android:pathData="M 370,625 C 320,610 290,590 308,562 C 324,536 348,544 334,514 C 322,488 292,484 275,470 L 283,478 L 272,482 C 290,494 314,498 321,518 C 328,538 298,536 288,564 C 278,592 315,618 370,635 Z" />
+
+    <!-- Duna frontal -->
+    <path
+        android:fillColor="#1E1712"
+        android:pathData="M 0,555 Q 180,520 360,565 L 360,640 L 0,640 Z" />
+
+</vector>

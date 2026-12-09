@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#120F0D"
+    tools:context=".MainActivity">
+
+    <!-- Fundo completo com dunas e cobras do deserto -->
+    <ImageView
+        android:id="@+id/bgDesertSnakes"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_desert_snakes"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Brasão superior da cobra do deserto -->
+    <ImageView
+        android:id="@+id/imgSerpentCrest"
+        android:layout_width="150dp"
+        android:layout_height="84dp"
+        android:layout_marginTop="32dp"
+        android:contentDescription="Emblema da serpente do deserto"
+        android:src="@drawable/ic_desert_serpent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif-light"
+        android:letterSpacing="0.35"
+        android:text="ARRAKIS"
+        android:textAllCaps="true"
+        android:textColor="#F2E5D5"
+        android:textSize="26sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgSerpentCrest" />
+
+    <TextView
+        android:id="@+id/txtSubtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="sans-serif"
+        android:letterSpacing="0.18"
+        android:text="REGISTRO DE IMPÉRIO"
+        android:textAllCaps="true"
+        android:textColor="#8C7A68"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtTitulo" />
+
+    <!-- Rótulo Nome -->
+    <TextView
+        android:id="@+id/lblNome"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:letterSpacing="0.15"
+        android:text="IDENTIFICAÇÃO"
+        android:textColor="#B89F86"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toTopOf="@id/editNome"
+        app:layout_constraintEnd_toEndOf="@id/editNome"
+        app:layout_constraintStart_toStartOf="@id/editNome" />
+
+    <!-- Campo Nome -->
+    <EditText
+        android:id="@+id/editNome"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="28dp"
+        android:background="@drawable/bg_dune_input"
+        android:hint="Nome"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="16dp"
+        android:textColor="#F2E5D5"
+        android:textColorHint="#6E5F50"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toTopOf="@id/tell"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtSubtitulo"
+        app:layout_constraintVertical_bias="0.34"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <!-- Rótulo Telefone -->
+    <TextView
+        android:id="@+id/lblTelefone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="6dp"
+        android:letterSpacing="0.15"
+        android:text="FREQUÊNCIA / CONTATO"
+        android:textColor="#B89F86"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toTopOf="@id/tell"
+        app:layout_constraintEnd_toEndOf="@id/tell"
+        app:layout_constraintStart_toStartOf="@id/tell"
+        app:layout_constraintTop_toBottomOf="@id/editNome" />
+
+    <!-- Campo Telefone -->
+    <EditText
+        android:id="@+id/tell"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="28dp"
+        android:background="@drawable/bg_dune_input"
+        android:hint="Telefone"
+        android:inputType="phone"
+        android:paddingHorizontal="16dp"
+        android:textColor="#F2E5D5"
+        android:textColorHint="#6E5F50"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toTopOf="@id/btnSalvar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lblTelefone" />
+
+    <!-- Botão Salvar -->
+    <Button
+        android:id="@+id/btnSalvar"
+        android:layout_width="0dp"
+        android:layout_height="54dp"
+        android:layout_marginHorizontal="28dp"
+        android:layout_marginTop="28dp"
+        android:background="@drawable/bg_dune_button"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.2"
+        android:text="SALVAR REGISTRO"
+        android:textAllCaps="true"
+        android:textColor="#120F0D"
+        android:textSize="14sp"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tell" />
+
+    <!-- Frase inferior -->
+    <TextView
+        android:id="@+id/txtRodape"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:letterSpacing="0.22"
+        android:text="O MEDO É O ASSASSINO DA MENTE"
+        android:textColor="#6E5B49"
+        android:textSize="10sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

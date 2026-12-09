@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="110dp"
+    android:viewportWidth="200"
+    android:viewportHeight="110">
+
+    <!-- Sol de Arrakis ao fundo -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#D97724"
+        android:pathData="M 100,45 m -26,0 a 26,26 0 1,0 52,0 a 26,26 0 1,0 -52,0" />
+
+    <path
+        android:pathData="M 100,45 m -21,0 a 21,21 0 1,0 42,0 a 21,21 0 1,0 -42,0"
+        android:strokeAlpha="0.65"
+        android:strokeColor="#D97724"
+        android:strokeWidth="1.2" />
+
+    <!-- Cobra / Verme do deserto em curva S -->
+    <path
+        android:fillColor="#E0812B"
+        android:pathData="M 52,92 C 78,86 105,78 96,62 C 88,48 68,52 76,36 C 83,22 108,18 128,22 L 122,27 L 132,30 C 114,30 94,32 90,41 C 85,51 108,49 113,64 C 118,81 86,92 52,92 Z" />
+
+    <!-- Segmentos / escamas dorsais -->
+    <path
+        android:pathData="M 76,82 L 82,78 M 86,70 L 92,67 M 78,44 L 84,45 M 93,27 L 96,32"
+        android:strokeColor="#120F0D"
+        android:strokeWidth="1.5" />
+
+    <!-- Dunas na base do emblema -->
+    <path
+        android:fillColor="#2B2118"
+        android:pathData="M 12,96 Q 65,78 130,94 T 188,90 L 188,106 L 12,106 Z" />
+
+    <path
+        android:fillColor="#120F0D"
+        android:pathData="M 12,101 Q 110,85 188,99 L 188,106 L 12,106 Z" />
+
+</vector>
